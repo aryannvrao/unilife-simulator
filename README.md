@@ -163,6 +163,7 @@ The entire game state lives in a single dictionary, making it easy to track stat
 ```text
 unilife-simulator/
 ├── unilife.py
+├── test_game_logic.py
 ├── README.md
 ├── .gitignore
 ├── requirements.txt
@@ -187,7 +188,7 @@ unilife-simulator/
 - Add more random events and tasks
 - Add difficulty modes
 - Implement the full stress-reduction system
-- Add unit tests for game logic
+- Add more unit tests for game logic
 - Refactor state handling into classes
 - Add alternate endings and achievements
 
